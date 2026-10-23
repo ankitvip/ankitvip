@@ -16,12 +16,10 @@
 <h1>Connect with me:</h1>
 <div style="display: flex; gap: 20px; align-items: center;">
 <a href="https://www.linkedin.com/in/ankit-sharma-06427b1a1/" target="_blank">
-    <img src="https://media.licdn.com/dms/image/C510BAQEzckjsySdXVw/company-logo_100_100/0?e=2159024400&v=beta&t=L0i_bLOuW3liVxqMGWTTLFcfA7g9j8VAWtg88UfR2b8" width="45" alt="LinkedIn Profile" />
+    <img src="Linkdin" width="45" alt="LinkedIn Profile" />
 </a>
 
-<a href="https://www.instagram.com/ankit_sharma_4318/" target="_blank">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" width="45"  alt="Instagram Profile">
-            </a>
+
 </div>
 <h1>Languages and Tools:</h1>
 
